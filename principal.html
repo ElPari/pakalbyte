@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Página Principal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- cargar header.html -->
+    <div id="header"></div>
+
+    <!-- cargar quienessomos.html -->
+    <section id="quienes"></section>
+
+    <!-- cargar footer.html -->
+    <div id="footer"></div>
+
+    <script>
+      async function loadFragment(id, url) {
+        try {
+          const res = await fetch(url);
+          if (!res.ok) throw new Error(res.status + ' ' + res.statusText);
+          document.getElementById(id).innerHTML = await res.text();
+        } catch (err) {
+          console.error('Error cargando fragmento', url, err);
+        }
+      }
+
+      loadFragment('header', 'header.html');
+      loadFragment('quienes', 'quienessomos.html');
+      loadFragment('footer', 'footer.html');
+    </script>
+    <footer role="contentinfo" aria-label="Pie de página">
+  <div class="footer-container">
+    <p class="copyright">
+      &copy; <span id="year"></span> Nombre de la empresa. Todos los derechos reservados.
+    </p>
+    <p class="legal-links">
+      <a href="aviso-legal.html">Aviso legal</a> ·
+      <a href="privacidad.html">Política de privacidad</a>
+    </p>
+  </div>
+
+  <script>
+    // Pone el año actual automáticamente
+    (function(){ 
+      const el = document.getElementById('year');
+      if (el) el.textContent = new Date().getFullYear();
+    })();
+  </script>
+</footer>
+</body>
+</html>

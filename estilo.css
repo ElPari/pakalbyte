@@ -1,0 +1,65 @@
+/* Estilos generales para secciones legales */
+section#aviso-legal,
+section#politica-privacidad {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 30px;
+  background-color: #f9f9f9;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-family: "Segoe UI", Arial, sans-serif;
+  line-height: 1.6;
+  color: #333;
+}
+
+/* Títulos principales */
+section#aviso-legal h1,
+section#politica-privacidad h1 {
+  font-size: 2em;
+  margin-bottom: 20px;
+  color: #004080;
+  text-align: center;
+}
+
+/* Subtítulos */
+section#aviso-legal h2,
+section#politica-privacidad h2 {
+  font-size: 1.4em;
+  margin-top: 25px;
+  margin-bottom: 10px;
+  color: #0066cc;
+  border-bottom: 1px solid #ccc;
+  padding-bottom: 5px;
+}
+
+/* Párrafos */
+section#aviso-legal p,
+section#politica-privacidad p {
+  margin-bottom: 15px;
+  text-align: justify;
+}
+
+/* Listas */
+section#aviso-legal ul,
+section#politica-privacidad ul {
+  margin: 10px 0 20px 20px;
+  padding: 0;
+}
+
+section#aviso-legal ul li,
+section#politica-privacidad ul li {
+  margin-bottom: 8px;
+  list-style-type: disc;
+}
+
+/* Enlaces */
+section#aviso-legal a,
+section#politica-privacidad a {
+  color: #0066cc;
+  text-decoration: none;
+}
+
+section#aviso-legal a:hover,
+section#politica-privacidad a:hover {
+  text-decoration: underline;
+}
